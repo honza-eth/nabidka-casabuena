@@ -124,33 +124,33 @@ window.VEHICLES = [
     id: "zeekr-9x",
     brand: "ZEEKR 9X ULTRA",
     category: "VLAJKOVÉ LUXUSNÍ SUV · 900 V PHEV",
-    strapline: "ULTRA 70 KWH · 6 MÍST · 660 KW",
+    strapline: "ULTRA 70 KWH · KOMPLETNÍ PPF · CHROM / BLACK OBSIDIAN",
     title: "Zeekr 9X Ultra 70 kWh",
     shortTitle: "Zeekr 9X Ultra",
     powertrainTag: "PHEV",
     availabilityGroup: "transit",
-    availabilityBadge: "ETA konec prosince 2026",
-    availabilityText: "Na cestě do ČR (železnice, příjezd konec prosince 2026 · černý a šedý lak, hnědý interiér)",
-    deliveryNote: "Vozy jsou v železniční přepravě z Číny s plánovaným příjezdem do ČR koncem prosince 2026. Možnost rezervace před proclením a individuálním schválením.",
-    summary: "Vlajkové šestimístné luxusní SUV délky 5,24 metru s 900V plug-in hybridním pohonem o výkonu 660 kW (898 koní), zrychlením 0–100 km/h za 3,9 s a 70kWh baterií CATL Freevoy s 6C ultrarychlým nabíjením.",
+    availabilityBadge: "ETA konec prosince 2026 · PPF",
+    availabilityText: "Na cestě do ČR (ETA konec prosince 2026) · všechny kusy s kompletní PPF (lesklá i matná úprava), chromový grill i černý kit Black Obsidian",
+    deliveryNote: "Vozy jsou v železniční přepravě s příjezdem koncem prosince 2026. Všechny kusy mají již aplikovanou kompletní ochrannou fólii PPF; v nabídce jsou standardní chromová maska, černý vizuální kit Black Obsidian i matná PPF úprava (včetně prvního prosincového kontejneru).",
+    summary: "Vlajkové šestimístné SUV délky 5,24 m s 900V pohonem 660 kW (898 koní), zrychlením 0–100 km/h za 3,9 s a 70kWh baterií CATL Freevoy. Všechny dovážené kusy mají celopolep ochrannou fólií PPF — k dispozici standardní chromová maska, černý kit Black Obsidian i matná úprava.",
     metrics: [
       { value: "660 kW", label: "898 koní, 935 Nm AWD" },
       { value: "3,9 s", label: "zrychlení 0–100 km/h" },
       { value: "380 km", label: "čistě EV dojezd (CLTC)" },
-      { value: "70 kWh", label: "900 V · 6C nabíjení (~9 min)" }
+      { value: "70 kWh", label: "900 V · kompletní PPF" }
     ],
     factsRight: [
-      { label: "Konfigurace", value: "6 míst (2+2+2 VIP)" },
+      { label: "Ochrana / vzhled", value: "PPF na všech kusech (i mat / Obsidian)" },
       { label: "Dostupnost", value: "ETA konec prosince 2026" }
     ],
-    footerIdentity: "Zeekr 9X Ultra 70 kWh  |  660 kW (898 koní)  |  0–100 km/h za 3,9 s  |  900V architektura",
+    footerIdentity: "Zeekr 9X Ultra 70 kWh  |  660 kW · 0–100 za 3,9 s  |  Kompletní PPF (lesk / mat / Black Obsidian)",
     exterior: [
+      "Všechny dovážené kusy chráněny kompletní fólií PPF (lesklá i matná úprava)",
+      "Volba vzhledu: standardní chromová maska nebo černý vizuální kit Black Obsidian",
+      "Matná PPF úprava k dispozici již v první prosincové zásilce",
       "Monumentální silueta vlajkového SUV (délka 5 239 mm, rozvor 3 169 mm)",
-      "Charakteristická vertikální přední maska a dělené Matrix LED světlomety",
-      "Celopásové zadní LED svítilny s integrovaným nápisem ZEEKR",
-      "Vícepaprsková 22palcová kovaná kola s prémiovým obutím",
-      "Elektricky výsuvné prahy a elektrické dovírání dveří (soft-close)",
-      "Střešní senzorový modul LiDAR integrovaný nad čelním sklem"
+      "22palcová kovaná kola (leštěná i celočerná dle vizuálního kitu)",
+      "Elektricky výsuvné prahy, soft-close dveře a střešní modul LiDAR"
     ],
     cabin: [
       "Prošívaná kůže Nappa v teplém koňakovém odstínu a pravé dřevo",
@@ -219,13 +219,14 @@ window.VEHICLES = [
       ["Kategorie", "M1, luxusní SUV"]
     ],
     specsChassis: [
-      ["Odpružení", "Dvoukomorové vzduchové"],
-      ["Tlumení", "Dvouventilové adaptivní CCD"],
-      ["Kola", "22palcová kovaná litá"]
+      ["Odpružení", "Dvoukomorové vzduchové + CCD"],
+      ["Ochrana laku", "Kompletní PPF (lesklá / matná)"],
+      ["Vizuální paket", "Chromová maska / Black Obsidian"]
     ],
-    specNote: "Specifikace platí pro čínskou verzi Zeekr 9X Ultra 70 kWh (dovážené vozy v laku šedá/černá s hnědým interiérem). Dojezd CLTC je vyšší než WLTP; rozhodující jsou údaje z dokumentů konkrétního VIN.",
+    specNote: "Specifikace platí pro čínskou verzi Zeekr 9X Ultra 70 kWh. Všechny dovážené vozy mají kompletní fólii PPF (k dispozici lesklá i matná úprava, standardní chromová maska i černý vizuální kit Black Obsidian). Dojezd CLTC je vyšší než WLTP.",
     photos: {
       hero: "assets/vehicles/zeekr-9x/hero.jpg",
+      purchase: "assets/vehicles/zeekr-9x/purchase.jpg",
       rear: "assets/vehicles/zeekr-9x/rear.jpg",
       d1: "assets/vehicles/zeekr-9x/d1.jpg",
       d2: "assets/vehicles/zeekr-9x/d2.jpg",

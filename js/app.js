@@ -33,6 +33,7 @@
 
   const PHOTO_LABELS = {
     hero: "Exteriér — přední pohled",
+    purchase: "Exteriér — provedení Black Obsidian / matná PPF",
     rear: "Exteriér — zadní / boční pohled",
     d1: "Přední sedadla a kabina",
     d2: "Zadní sedadla",
@@ -157,7 +158,9 @@
         .map(([k, val]) => `<tr><td>${k}</td><td>${val}</td></tr>`)
         .join("");
 
-      const thumbRoles = ["rear", "d1", "d2", "t1", "t2"];
+      const thumbRoles = v.photos.purchase
+        ? ["purchase", "rear", "d1", "d2", "t1"]
+        : ["rear", "d1", "d2", "t1", "t2"];
       const thumbsHtml = thumbRoles
         .map((r) => `<button type="button" class="thumb" data-role="${r}" aria-label="${PHOTO_LABELS[r]}"><img src="${v.photos[r]}" loading="lazy" alt="${v.title} — ${PHOTO_LABELS[r]}"></button>`)
         .join("");

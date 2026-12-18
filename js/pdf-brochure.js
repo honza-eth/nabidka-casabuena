@@ -404,7 +404,7 @@
     p5.drawRectangle({ x: 0, y: 0, width: PAGE_W, height: PAGE_H, color: C.cream });
     drawHeaderBar(p5, vehicle.brand, "CENA A PŘEDÁNÍ", fonts);
 
-    await drawPhotoFrame(pdfDoc, p5, vehicle.photos.hero, M, 476, PAGE_W - 2 * M, 296);
+    await drawPhotoFrame(pdfDoc, p5, vehicle.photos.purchase || vehicle.photos.hero, M, 476, PAGE_W - 2 * M, 296);
 
     // Tabulka CENA (přesně podle zadaných hodnot bez DPH / s DPH / na vyžádání)
     let py = 446;
