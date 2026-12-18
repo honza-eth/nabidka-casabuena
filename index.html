@@ -1,0 +1,176 @@
+<!doctype html>
+<html lang="cs">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Nabídka dovážených vozů · Generátor klientských PDF brožur</title>
+  <meta name="description" content="Přehled dovážených vozů s okamžitým generováním 5stránkových white-label PDF brožur s vlastní cenou bez DPH nebo s DPH.">
+  <meta name="robots" content="noindex, nofollow">
+  <meta name="theme-color" content="#0e0f12">
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' fill='%230e0f12'/%3E%3Crect x='6' y='6' width='20' height='20' fill='none' stroke='%23b87333' stroke-width='2.5'/%3E%3C/svg%3E">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@400;500&family=IBM+Plex+Sans:wght@400;500;600&family=Zalando+Sans+Expanded:wght@400;500&display=swap">
+  <link rel="stylesheet" href="styles.css">
+  <script src="assets/vendor/pdf-lib.min.js" defer></script>
+  <script src="assets/vendor/fontkit.umd.min.js" defer></script>
+  <script src="data/vehicles.js" defer></script>
+  <script src="js/pdf-brochure.js" defer></script>
+  <script src="js/app.js" defer></script>
+</head>
+<body>
+
+<header class="topbar">
+  <div class="wrap topbar-in">
+    <a class="brand" href="#top">NABÍDKA VOZŮ</a>
+    <p class="topbar-note">5stránkové white-label PDF brožury na klik</p>
+  </div>
+</header>
+
+<main id="top">
+  <section class="hero">
+    <div class="wrap hero-grid">
+      <div>
+        <p class="eyebrow">AKTUÁLNÍ DOVOZY · ČR A NA CESTĚ</p>
+        <h1>Katalog vozů &amp; PDF brožury pro klienty</h1>
+      </div>
+      <div class="hero-aside">
+        <p>U každého modelu vygenerujete během vteřiny 5stránkovou klientskou PDF brožuru (styl Zeekr) bez jakéhokoli brandingu. Před stažením stačí dopsat vlastní prodejní cenu <strong>bez DPH</strong> nebo <strong>s DPH</strong> — nebo ponechat „Cena na vyžádání“.</p>
+      </div>
+    </div>
+  </section>
+
+  <section class="catalog" aria-label="Katalog vozů">
+    <div class="wrap">
+      <div class="toolbar" role="toolbar" aria-label="Filtrovat modely">
+        <div class="filters" id="filters">
+          <button type="button" class="chip is-active" data-filter="all">Všechny modely <span id="count-all"></span></button>
+          <button type="button" class="chip" data-filter="instock">V ČR / skladem</button>
+          <button type="button" class="chip" data-filter="transit">Na cestě</button>
+          <button type="button" class="chip" data-filter="BEV">Elektromobily (BEV)</button>
+          <button type="button" class="chip" data-filter="PHEV">Plug-in hybrid / EREV</button>
+        </div>
+        <p class="toolbar-meta">Všechny brožury obsahují ověřené fotky a zrychlení 0–100 km/h.</p>
+      </div>
+
+      <div class="cards" id="vehicle-grid"></div>
+    </div>
+  </section>
+</main>
+
+<footer class="foot">
+  <div class="wrap foot-in">
+    <p>Interní partnerský katalog pro přípravu klientských nabídek · vygenerovaná PDF jsou 100 % white-label.</p>
+    <p class="mono">nabidka.casabuena.cz</p>
+  </div>
+</footer>
+
+<!-- Modální okno pro zadání ceny a vygenerování 5stránkového white-label PDF -->
+<dialog class="modal" id="pdf-modal" aria-labelledby="modal-title">
+  <div class="modal-head">
+    <div>
+      <p class="modal-kicker">5STRÁNKOVÁ WHITE-LABEL BROŽURA (A4 · CZ)</p>
+      <h2 id="modal-title">Vygenerovat PDF</h2>
+    </div>
+    <button type="button" class="modal-close" id="modal-close" aria-label="Zavřít">✕</button>
+  </div>
+
+  <form class="modal-body" id="pdf-form" novalidate>
+    <div class="modal-car" id="modal-car-summary"></div>
+
+    <fieldset class="field-group">
+      <legend>Jakou cenu vepsat do PDF?</legend>
+      <div class="mode-grid" role="radiogroup">
+        <label class="mode-opt">
+          <input type="radio" name="priceMode" value="net" checked>
+          <span><strong>Cena bez DPH</strong><small>Do PDF se propíše částka bez DPH</small></span>
+        </label>
+        <label class="mode-opt">
+          <input type="radio" name="priceMode" value="gross">
+          <span><strong>Cena s DPH</strong><small>Do PDF se propíše konečná cena s 21 % DPH</small></span>
+        </label>
+        <label class="mode-opt">
+          <input type="radio" name="priceMode" value="both">
+          <span><strong>Obě ceny</strong><small>Zobrazí cenu bez DPH i s DPH vedle sebe</small></span>
+        </label>
+        <label class="mode-opt">
+          <input type="radio" name="priceMode" value="on_request">
+          <span><strong>Bez ceny</strong><small>V PDF bude „Cena na vyžádání“</small></span>
+        </label>
+      </div>
+    </fieldset>
+
+    <div class="price-panel" id="price-inputs-wrap">
+      <div class="currency-row">
+        <span class="label-sm">Měna</span>
+        <div class="seg" role="group" aria-label="Měna">
+          <button type="button" class="seg-btn is-active" data-currency="CZK">Kč (CZK)</button>
+          <button type="button" class="seg-btn" data-currency="EUR">€ (EUR)</button>
+        </div>
+      </div>
+
+      <div class="price-cols">
+        <label class="input-box">
+          <span>Cena bez DPH</span>
+          <div class="input-wrap">
+            <input type="text" inputmode="numeric" id="input-net" placeholder="např. 1 490 000" autocomplete="off">
+            <em class="unit-label">Kč</em>
+          </div>
+        </label>
+        <label class="input-box">
+          <span>Cena s DPH (21 %)</span>
+          <div class="input-wrap">
+            <input type="text" inputmode="numeric" id="input-gross" placeholder="např. 1 802 900" autocomplete="off">
+            <em class="unit-label">Kč</em>
+          </div>
+        </label>
+      </div>
+      <p class="hint">Zadejte kteroukoli z obou kolonek — druhá se automaticky přepočítá sazbou 21 % DPH.</p>
+    </div>
+
+    <details class="optional-contact">
+      <summary>Volitelně: doplnit vlastní kontakt na 5. stranu PDF (jinak 100 % white-label)</summary>
+      <div class="contact-cols">
+        <label class="input-box">
+          <span>Jméno / firma</span>
+          <input type="text" id="input-cname" placeholder="ponechte prázdné pro čistý white-label">
+        </label>
+        <label class="input-box">
+          <span>Telefon</span>
+          <input type="text" id="input-cphone" placeholder="+420 …">
+        </label>
+        <label class="input-box">
+          <span>E-mail</span>
+          <input type="email" id="input-cemail" placeholder="jmeno@domena.cz">
+        </label>
+      </div>
+    </details>
+
+    <div class="preview-strip" id="price-preview"></div>
+
+    <div class="modal-actions">
+      <button type="button" class="btn btn-ghost" id="modal-cancel">Zrušit</button>
+      <button type="submit" class="btn btn-primary" id="modal-submit">Stáhnout 5stránkové PDF</button>
+    </div>
+    <p class="status-line" id="modal-status" aria-live="polite"></p>
+  </form>
+</dialog>
+
+<!-- Fullscreen lightbox pro rychlou kontrolu fotek -->
+<dialog class="lightbox" id="lightbox" aria-label="Náhled fotografie">
+  <div class="lb-stage">
+    <img id="lb-img" src="data:," alt="">
+  </div>
+  <div class="lb-bar">
+    <p id="lb-cap"></p>
+    <div class="lb-nav">
+      <button type="button" id="lb-prev" aria-label="Předchozí">←</button>
+      <span id="lb-count" class="mono"></span>
+      <button type="button" id="lb-next" aria-label="Další">→</button>
+      <button type="button" id="lb-close">Zavřít</button>
+    </div>
+  </div>
+</dialog>
+
+</body>
+</html>
