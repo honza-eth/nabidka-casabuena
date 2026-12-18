@@ -105,9 +105,10 @@ window.VEHICLES = [
       ["Rozchod kol (př. / zad.)", "1 635 / 1 650 mm"],
       ["Pneumatiky", "245/45 R19"]
     ],
-    specNote: "Specifikace vychází z výrobního osvědčení a certifikátu shody CCC pro konkrétní dovážený kus (model MR7001BEV103). Dojezd CLTC je čínská metodika; reálný evropský dojezd WLTP je nižší. Ilustrační snímky odpovídají modelové řadě 007GT.",
+    specNote: "Specifikace vychází z výrobního osvědčení a certifikátu shody CCC pro konkrétní dovážený kus (model MR7001BEV103). Fotografie exteriéru, displejů a kufru zachycují reálný dovážený modrý kus; vybrané detaily sedadel jsou ilustrační ze stejné modelové řady. Dojezd CLTC je čínská metodika.",
     photos: {
       hero: "assets/vehicles/zeekr-007gt/hero.jpg",
+      purchase: "assets/vehicles/zeekr-007gt/purchase.jpg",
       rear: "assets/vehicles/zeekr-007gt/rear.jpg",
       d1: "assets/vehicles/zeekr-007gt/d1.jpg",
       d2: "assets/vehicles/zeekr-007gt/d2.jpg",
@@ -153,7 +154,7 @@ window.VEHICLES = [
       "Elektricky výsuvné prahy, soft-close dveře a střešní modul LiDAR"
     ],
     cabin: [
-      "Prošívaná kůže Nappa v teplém koňakovém odstínu a pravé dřevo",
+      "Prošívaná kůže Nappa (koňaková i dvoubarevná světlá/tmavá konfigurace) a pravé dřevo",
       "Ovládání elektrických sedadel v kovovém provedení na výplních dveří",
       "Dvojité akustické zasklení pro mimořádné odhlučnění kabiny",
       "Integrovaná chladicí a vyhřívací schránka mezi sedadly",
@@ -171,7 +172,7 @@ window.VEHICLES = [
       "Plochá podlaha a pohodlné nastupování díky vzduchovému podvozku"
     ],
     displays: [
-      "Širokoúhlá sestava předních displejů (centrální + spolujezdec)",
+      "Velký centrální dotykový OLED displej infotainmentu (jednoduchá přední obrazovka)",
       "Digitální přístrojový štít a velkoplošný AR head-up displej",
       "Výklopná stropní obrazovka pro cestující ve druhé a třetí řadě",
       "Prémiový audiosystém Naim s kovovými mřížkami ve dveřích",
@@ -223,7 +224,7 @@ window.VEHICLES = [
       ["Ochrana laku", "Kompletní PPF (lesklá / matná)"],
       ["Vizuální paket", "Chromová maska / Black Obsidian"]
     ],
-    specNote: "Specifikace platí pro čínskou verzi Zeekr 9X Ultra 70 kWh. Všechny dovážené vozy mají kompletní fólii PPF (k dispozici lesklá i matná úprava, standardní chromová maska i černý vizuální kit Black Obsidian). Dojezd CLTC je vyšší než WLTP.",
+    specNote: "Specifikace platí pro čínskou verzi Zeekr 9X Ultra 70 kWh. Fotografie v brožuře pocházejí přímo z reálných dovážených kusů (včetně matné i lesklé PPF a jednoduché centrální obrazovky vpředu). Dojezd CLTC je vyšší než WLTP.",
     photos: {
       hero: "assets/vehicles/zeekr-9x/hero.jpg",
       purchase: "assets/vehicles/zeekr-9x/purchase.jpg",
@@ -272,7 +273,7 @@ window.VEHICLES = [
       "Vysoká světlá výška a precizní slícování karoserie"
     ],
     cabin: [
-      "Luxusní kožené čalounění v teplém koňakovém tónu s jemnou perforací",
+      "Luxusní prošívané kožené čalounění (vínový i koňakový tón dle kusu) s jemnou perforací",
       "Prošívaný reliéf VOYAH na hlavových opěrkách a výplních dveří",
       "Tichá akustická kabina s vícevrstvými skly",
       "Široká středová konzole s úložným prostorem a držáky nápojů",
@@ -290,7 +291,7 @@ window.VEHICLES = [
       "Samostatná zóna klimatizace pro zadní cestující"
     ],
     displays: [
-      "Kokpit HarmonySpace s velkými displeji pro řidiče i spolujezdce",
+      "Kokpit HarmonySpace s velkým centrálním dotykovým displejem (jednoduchá přední obrazovka)",
       "Přehledný digitální přístrojový štít a head-up displej",
       "Výklopná zábavní obrazovka pro zadní cestující",
       "Prémiový prostorový audiosystém s výškovými měniči ve dveřích",
@@ -342,9 +343,10 @@ window.VEHICLES = [
       ["Rozchod kol (př. / zad.)", "1 738 / 1 755 mm"],
       ["Pneumatiky", "275/45 R22"]
     ],
-    specNote: "Technické parametry vycházejí z výrobního osvědčení a certifikátu shody CCC dováženého vozu EQ6520AD5F2PHEV a oficiální dokumentace Voyah. Hodnoty CLTC se liší od evropského cyklu WLTP.",
+    specNote: "Technické parametry vycházejí z výrobního osvědčení a certifikátu shody CCC dováženého vozu EQ6520AD5F2PHEV. Všechny fotografie zachycují reálné dovážené kusy včetně studiové PPF úpravy a jednoduchého centrálního displeje. Hodnoty CLTC se liší od WLTP.",
     photos: {
       hero: "assets/vehicles/voyah-taishan-maxplus/hero.jpg",
+      purchase: "assets/vehicles/voyah-taishan-maxplus/purchase.jpg",
       rear: "assets/vehicles/voyah-taishan-maxplus/rear.jpg",
       d1: "assets/vehicles/voyah-taishan-maxplus/d1.jpg",
       d2: "assets/vehicles/voyah-taishan-maxplus/d2.jpg",
@@ -408,7 +410,7 @@ window.VEHICLES = [
       "Sklopná zadní sedadla rozšiřující rovnou ložnou plochu"
     ],
     displays: [
-      "Systém Huawei HarmonySpace 5 s velkým centrálním dotykovým displejem",
+      "Systém Huawei HarmonySpace 5 s jedním velkým centrálním dotykovým displejem",
       "Digitální přístrojový štít a head-up displej v zorném poli řidiče",
       "Plynulé propojení a čistá grafika ovládání celého vozu",
       "360° panoramatický kamerový systém s průhledným podvozkem",
@@ -460,9 +462,10 @@ window.VEHICLES = [
       ["Brzdy", "Kotoučové s rekuperací"],
       ["Kategorie", "M1, pětimístné SUV"]
     ],
-    specNote: "Specifikace platí pro 2025 Voyah Free+ AWD Kunlun. Dovážených 6 kusů má doložené nájezdy 4 666–9 645 km a první registraci 07–09/2025. Dojezd CLTC je čínská norma.",
+    specNote: "Specifikace platí pro 2025 Voyah Free+ AWD Kunlun (6 ks, doložené nájezdy 4 666–9 645 km, první registrace 07–09/2025). Všechny fotografie zachycují reálné dovážené kusy s jednoduchým centrálním displejem. Dojezd CLTC je čínská norma.",
     photos: {
       hero: "assets/vehicles/voyah-free-plus/hero.jpg",
+      purchase: "assets/vehicles/voyah-free-plus/purchase.jpg",
       rear: "assets/vehicles/voyah-free-plus/rear.jpg",
       d1: "assets/vehicles/voyah-free-plus/d1.jpg",
       d2: "assets/vehicles/voyah-free-plus/d2.jpg",
@@ -578,7 +581,7 @@ window.VEHICLES = [
       ["Architektura", "800 V vysokonapěťová"],
       ["Karoserie", "Pětidveřové full-size SUV"]
     ],
-    specNote: "Parametry odpovídají verzi Voyah Taishan X8 800V PHEV 65 kWh (čínský katalog). Přesnou výbavu a technické údaje konkrétního kusu potvrdíme podle výrobního listu a VIN před rezervací.",
+    specNote: "Parametry odpovídají verzi Voyah Taishan X8 800V PHEV 65 kWh (čínský katalog). Vozy jsou teprve v přípravě před nakládkou, proto jsou snímky zatím ilustrační modelové; reálné fotky konkrétních kusů doplníme po předexportní kontrole.",
     photos: {
       hero: "assets/vehicles/voyah-taishan-x8/hero.jpg",
       rear: "assets/vehicles/voyah-taishan-x8/rear.jpg",
@@ -696,7 +699,7 @@ window.VEHICLES = [
       ["Uzávěrky", "Přední + zadní elektronická uzávěrka"],
       ["Audio", "DYNAUDIO"]
     ],
-    specNote: "Specifikace platí pro M-Hero 917 (Mengshi 917) EREV 600 kW / 65,8 kWh. Finální údaje a výbavu ověříme podle výrobního listu konkrétního VIN při rezervaci.",
+    specNote: "Specifikace platí pro M-Hero 917 (Mengshi 917) EREV 600 kW / 65,8 kWh. Dovážené dva kusy procházejí aplikací PPF před odesláním; použité snímky jsou ilustrační ze stejné specifikace a studiové fotky reálných vozů doplníme po dokončení PPF.",
     photos: {
       hero: "assets/vehicles/m-hero-917/hero.jpg",
       rear: "assets/vehicles/m-hero-917/rear.jpg",
